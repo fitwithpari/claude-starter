@@ -12,10 +12,10 @@
 - Project initialized from claude-starter template
 
 ## Current Blocker
-None — run /setup-matt-pocock-skills to wire up the issue tracker and triage labels.
+None.
 
 ## Next Actions
-1. Run `/setup-matt-pocock-skills` to configure issue tracker, triage labels, and domain docs
+1. Run `/setup-matt-pocock-skills` — guided wizard to confirm issue tracker, triage label vocabulary, and domain doc layout. Defaults (GitHub + standard labels + single-context) are pre-filled in `docs/agents/`; the wizard updates them if your project differs.
 2. Run `/grill-me` to resolve design decisions before building
 3. Run `/to-prd` to write the spec
 4. Run `/to-issues` to break it into vertical slices
